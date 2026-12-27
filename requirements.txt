@@ -1,0 +1,7 @@
+# Python 3.12. Samakan versi scikit-learn dengan versi saat model dilatih.
+streamlit>=1.55,<2
+numpy>=2.2,<3
+pandas>=2.2,<4
+scipy>=1.15,<2
+scikit-learn==1.8.0
+joblib>=1.5.3,<2

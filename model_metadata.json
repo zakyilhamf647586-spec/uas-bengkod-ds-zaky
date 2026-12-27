@@ -1,0 +1,79 @@
+{
+  "model": "Random Forest",
+  "scenario": "Tuned",
+  "best_params": {
+    "classifier__max_depth": 12,
+    "classifier__min_samples_leaf": 2,
+    "classifier__n_estimators": 100
+  },
+  "features": [
+    "kode_kota",
+    "indeks_pembangunan_kota",
+    "jenis_kelamin",
+    "pengalaman_relevan",
+    "status_kuliah",
+    "pendidikan",
+    "jurusan",
+    "lama_pengalaman_thn",
+    "ukuran_perusahaan",
+    "tipe_perusahaan",
+    "jeda_pindah_kerja_thn",
+    "sumber_info",
+    "skor_tes_awal",
+    "skor_kepuasan_kerja",
+    "persentase_kenaikan_gaji",
+    "jarak_rumah_ke_kantor_km",
+    "kegiatan_ekstrakurikuler",
+    "estimasi_gaji_bulanan_juta"
+  ],
+  "excluded_features": [
+    "id_peserta",
+    "sudah_ajukan_resign",
+    "akses_lamaran_linkedin",
+    "jam_pelatihan",
+    "jumlah_modul_selesai",
+    "kode_departemen_asal",
+    "tanggal_daftar",
+    "sertifikasi_it"
+  ],
+  "target": "ingin_pindah_kerja",
+  "labels": {
+    "0": "Tidak ingin pindah kerja",
+    "1": "Ingin pindah kerja"
+  },
+  "train_n": 15326,
+  "holdout_n": 3832,
+  "split_sha256": "d05d22af9f1f842c89741b0e00a368a4b21fb68b0e5ac123a7b9826e77211b66",
+  "csv_sha256": "3071ac728ac16a31ae50d4d628736aa2ea39243fcdf144f467528942fa2aa5e4",
+  "model_sha256": "40b29ba2263e53be08945e64c57b49fcbf168e9525e58d7bda12fa275d25827d",
+  "cv": {
+    "accuracy": 0.8072556875439622,
+    "precision": 0.5917419879655035,
+    "recall": 0.7328638401259282,
+    "f1": 0.6546798064145276,
+    "roc_auc": 0.8581118467277735,
+    "average_precision": 0.6814999701991158,
+    "balanced_accuracy": 0.7824174651000935
+  },
+  "cv_f1_std": 0.011837558278887538,
+  "holdout": {
+    "accuracy": 0.8071503131524008,
+    "precision": 0.5879478827361564,
+    "recall": 0.7560209424083769,
+    "f1": 0.6614750343563903,
+    "roc_auc": 0.8628501547750983,
+    "average_precision": 0.6872934916468924,
+    "balanced_accuracy": 0.790071646039086
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "python": "3.12.16",
+  "cutoff": "Setelah pendaftaran dan tes awal sebelum aktivitas pelatihan dan label diketahui",
+  "limitations": "Akademik, bukan keputusan rekrutmen; probabilitas belum dikalibrasi; holdout pasca-EDA."
+}
